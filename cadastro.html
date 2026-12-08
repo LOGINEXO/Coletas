@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffe600">
+<meta name="description" content="Conheça como seu comércio pode se candidatar para atuar como ponto de coleta de encomendas do Mercado Livre.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ML COLETAS">
+<meta property="og:title" content="Faça seu cadastro! 🚀">
+<meta property="og:description" content="É rápido e fácil! Menos de 2 minutos para iniciar seu cadastro de interesse.">
+<meta property="og:url" content="https://coletasbr.pages.dev/cadastro">
+<meta property="og:image" content="https://coletasbr.pages.dev/assets/mercado-livre-preview-v2.jpg">
+<meta property="og:image:secure_url" content="https://coletasbr.pages.dev/assets/mercado-livre-preview-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="ML COLETAS — oportunidade para comércios serem pontos de coleta">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coletasbr.pages.dev/assets/mercado-livre-preview-v2.jpg">
+<meta name="twitter:title" content="ML COLETAS | Oportunidades para Comércios">
+<meta name="twitter:description" content="Descubra como seu estabelecimento pode se candidatar a um ponto de coleta.">
+<link rel="canonical" href="https://coletasbr.pages.dev/cadastro">
+<title>Cadastro | ML COLETAS</title>
+<style>
+:root{--yellow:#ffe600;--navy:#2d3277;--navy2:#20265f;--ink:#1d2440;--muted:#68718a;--paper:#f6f7fb;--white:#fff;--line:#e6e8f0;--green:#147a4b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+.header{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:1px solid #e8d200;box-shadow:0 5px 20px #25295b12}
+.nav{min-height:100px;display:flex;align-items:center;justify-content:center;gap:22px;position:relative}
+.brand{display:flex;align-items:center;justify-content:center;gap:15px;min-width:0;text-align:center}
+.brand-logo{width:78px;height:78px;object-fit:cover;border-radius:15px;border:3px solid var(--navy);box-shadow:0 5px 12px #171c5220}
+.brand-name{font-size:22px;font-weight:950;letter-spacing:-.04em;color:var(--navy);line-height:1.05}
+.brand-sub{display:block;margin-top:7px;font-size:11px;font-weight:800;letter-spacing:.06em;color:#3d427d;text-transform:none}
+.nav-right{display:flex;align-items:center;gap:20px;position:absolute;right:0;top:50%;transform:translateY(-50%)}
+.meli-word{width:142px;height:auto;max-height:56px;object-fit:contain}
+.meli-fallback{display:none;font-size:17px;font-weight:950;letter-spacing:-.06em;color:var(--navy)}
+.nav-cta{background:var(--navy);color:#fff;padding:14px 19px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.02em;box-shadow:0 5px 0 #171b50;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.nav-cta:hover{transform:translateY(2px);box-shadow:0 3px 0 #171b50}
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:76px 0 70px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;pointer-events:none}
+.hero:before{width:590px;height:590px;right:-170px;top:-260px}
+.hero:after{width:410px;height:410px;right:-80px;top:-165px}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border-radius:999px;background:#ffffff13;border:1px solid #ffffff32;color:var(--yellow);font-size:11px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px #ffe60022}
+.hero h1{font-size:clamp(40px,5.5vw,68px);line-height:.99;letter-spacing:-.065em;margin:22px 0 20px;max-width:700px}
+.hero h1 span{color:var(--yellow)}
+.hero-copy{font-size:18px;line-height:1.65;color:#e9eafb;max-width:610px;margin:0 0 28px}
+.hero-copy strong{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:var(--yellow);color:var(--navy);padding:17px 23px;border-radius:12px;font-weight:950;font-size:14px;letter-spacing:.025em;box-shadow:0 9px 25px #10143d44;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.hero-note{display:flex;align-items:center;gap:8px;margin-top:17px;font-size:12px;color:#c6c9e7}
+.hero-note b{color:var(--yellow)}
+.hero-visual{position:relative;min-height:390px;display:grid;place-items:center}
+.trustbar{background:var(--yellow);padding:16px 0}
+.trust-items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trust-item{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--navy);font-size:13px;font-weight:850;text-align:center}
+.trust-item b{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--navy);color:var(--yellow);font-size:14px}
+.section{padding:82px 0}
+.section-heading{max-width:760px;margin-bottom:35px}
+.kicker{display:block;margin-bottom:12px;font-size:11px;font-weight:950;letter-spacing:.15em;color:#7379a2;text-transform:uppercase}
+.section h2{font-size:clamp(31px,4vw,47px);line-height:1.06;letter-spacing:-.055em;color:var(--navy);margin:0 0 14px}
+.lead{font-size:17px;line-height:1.7;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 12px 30px #22295b08}
+.step-number{width:46px;height:46px;display:grid;place-items:center;background:var(--yellow);color:var(--navy);border-radius:14px;font-size:17px;font-weight:950}
+.step h3{margin:19px 0 8px;color:var(--navy);font-size:19px;letter-spacing:-.025em}
+.step p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+.criteria{background:#fff8c8}
+.criteria-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.criteria-panel{background:#fff;border:1px solid #eee5a7;border-radius:22px;padding:27px;box-shadow:0 15px 35px #423b150a}
+.criteria-list{display:grid;gap:17px}
+.criteria-item{display:flex;gap:13px;align-items:flex-start;color:#414865;font-size:14px;line-height:1.5;font-weight:650}
+.criteria-item i{flex:0 0 25px;width:25px;height:25px;display:grid;place-items:center;background:#e5f7ed;color:var(--green);border-radius:50%;font-style:normal;font-weight:950}
+.criteria-note{margin-top:22px;padding:13px 15px;border-radius:12px;background:#fff9dc;color:#77703d;font-size:12px;line-height:1.5}
+.form-section{background:#eef0f8}
+.form-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:45px;align-items:start}
+.form-side{position:sticky;top:122px}
+.form-side h2{margin-bottom:17px}
+.form-points{display:grid;gap:13px;margin-top:25px}
+.form-point{display:flex;gap:10px;color:#59617d;font-size:14px;line-height:1.5}
+.form-point b{color:var(--navy)}
+.form-card{background:#fff;padding:32px;border-radius:24px;border:1px solid #e1e4ef;box-shadow:0 20px 55px #252b6615}
+.form-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:23px}
+.form-card h3{margin:0 0 5px;color:var(--navy);font-size:25px;letter-spacing:-.04em}
+.form-card-head p{margin:0;color:var(--muted);font-size:13px}
+.form-chip{padding:8px 10px;border-radius:9px;background:#fff4ad;color:var(--navy);font-size:10px;font-weight:950;letter-spacing:.08em;white-space:nowrap}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:grid;gap:7px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:12px;font-weight:850;color:#414967}
+.field label span{font-weight:500;color:#858ba1}
+.field input,.field select{width:100%;min-width:0;padding:14px 14px;border:1px solid #d9deeb;border-radius:11px;font:inherit;font-size:14px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.field input::placeholder{color:#a1a7b8}
+.field input:focus,.field select:focus{border-color:var(--navy);box-shadow:0 0 0 3px #2d327718}
+.optional-help{font-size:11px;color:#858ba1;line-height:1.4}
+.document-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.document-tab{margin:0!important;padding:12px;border:1px solid #d9deeb!important;border-radius:10px;background:#f7f8fc;color:#59617d;font-size:13px!important;font-weight:900!important}
+.document-tab.active{background:var(--navy);border-color:var(--navy)!important;color:#fff}
+.document-tab:focus-visible{outline:3px solid #2d327733;outline-offset:2px}
+.form-card button{width:100%;border:0;cursor:pointer;margin-top:20px;font:inherit;font-size:14px;font-weight:950}
+.privacy{margin:14px 0 0;color:#7a8198;font-size:11px;line-height:1.55}
+.notice{display:none;margin-top:13px;padding:12px 14px;border-radius:11px;background:#eaf8ef;color:#14633e;font-size:13px}
+.footer{background:var(--navy2);color:#e3e5f6;padding:29px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-brand{font-weight:950;font-size:17px;color:#fff}
+.footer-meli-logo{display:block;width:150px;max-width:100%;height:auto;max-height:48px;object-fit:contain;margin-bottom:9px;filter:brightness(0) invert(1)}
+.footer-copy{max-width:740px;color:#c8cbe0;font-size:11px;line-height:1.55;text-align:right}
+@media(max-width:900px){.hero-grid{gap:30px}.hero-visual{min-height:320px}.criteria-grid{gap:30px}.form-grid{gap:28px}}
+@media(max-width:700px){
+ .wrap{width:min(100% - 30px,560px)}
+ .nav{min-height:86px;gap:10px}
+ .brand{gap:10px;max-width:65%;}
+ .brand-logo{width:54px;height:54px;border-radius:11px;border-width:2px}
+ .brand-name{font-size:17px}
+ .brand-sub{font-size:9px;letter-spacing:.02em;max-width:190px;line-height:1.25}
+ .nav-right{gap:9px;right:0}
+ .meli-word{width:94px;max-height:39px}
+ .nav-cta{padding:11px 12px;font-size:10px;box-shadow:0 3px 0 #171b50}
+ .hero{padding:54px 0 42px}
+ .hero-grid{grid-template-columns:1fr;gap:16px}
+ .hero h1{font-size:clamp(38px,11vw,54px);margin:18px 0 15px}
+ .hero-copy{font-size:15px;line-height:1.6;margin-bottom:22px}
+ .hero-visual{min-height:330px;margin-top:5px;padding-top:38px}
+ 
+ 
+ 
+ .trustbar{padding:12px 0}
+ .trust-items{grid-template-columns:1fr;gap:9px}
+ .trust-item{justify-content:flex-start;text-align:left;font-size:12px}
+ .section{padding:58px 0}
+ .section-heading{margin-bottom:25px}
+ .section h2{font-size:34px}
+ .lead{font-size:15px}
+ .steps{grid-template-columns:1fr;gap:12px}
+ .step{display:grid;grid-template-columns:48px 1fr;column-gap:14px;padding:19px}
+ .step-number{grid-row:span 2}
+ .step h3{margin:1px 0 5px;font-size:17px}
+ .step p{font-size:13px}
+ .criteria-grid{grid-template-columns:1fr;gap:22px}
+ .criteria-panel{padding:21px}
+ .form-grid{grid-template-columns:1fr;gap:22px}
+ .form-side{position:static}
+ .form-points{grid-template-columns:1fr 1fr;gap:10px}
+ .form-point{font-size:12px}
+ .form-card{padding:22px 18px;border-radius:19px}
+ .form-card-head{align-items:flex-start}
+ .form-card h3{font-size:22px}
+ .fields{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .footer-inner{align-items:flex-start;flex-direction:column}
+ .footer-copy{text-align:left}
+}
+@media(max-width:380px){.nav-right .meli-word{display:none}.nav-cta{padding:10px}.brand-sub{max-width:145px;font-size:8px}.brand{max-width:68%;gap:7px}.brand-logo{width:46px;height:46px}.form-chip{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.wizard-card{max-width:850px;margin:0 auto;padding:clamp(22px,4vw,42px)}
+.wizard-progress{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 34px;max-width:520px}
+.wizard-step{display:flex;align-items:center;gap:9px;color:#9298aa;font-size:13px;font-weight:800;white-space:nowrap}
+.wizard-step span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#edf0f6;color:#777f98;font-weight:950}
+.wizard-step.active{color:var(--navy)}.wizard-step.active span{background:var(--yellow);color:var(--navy)}
+.wizard-step.done span{background:#e3f6eb;color:#147a4b}
+.wizard-line{height:2px;flex:1;max-width:100px;background:#e4e7ef}.wizard-line.done{background:var(--navy)}
+.wizard-panel[hidden]{display:none}
+.question-list{display:grid;gap:18px}
+.question{margin:0;padding:0 0 18px;border:0;border-bottom:1px solid var(--line);min-width:0}
+.question legend{display:flex;gap:11px;align-items:flex-start;width:100%;margin-bottom:12px;color:var(--navy);font-size:15px;font-weight:900;line-height:1.45}
+.question legend span{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#fff4ad;font-size:12px}
+.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.choice{display:block;cursor:pointer;min-width:0}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice span{display:flex;align-items:center;min-height:45px;padding:11px 13px;border:1px solid #dfe3ed;border-radius:11px;color:#4e5672;font-size:13px;font-weight:700;line-height:1.35;transition:border-color .15s,background .15s,box-shadow .15s}
+.choice input:checked+span{border-color:var(--navy);background:#f0f1ff;color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+.choice input:focus-visible+span{outline:3px solid #2d327733;outline-offset:2px}
+.wizard-button{margin-top:22px!important}
+.wizard-actions{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}
+.wizard-actions .wizard-button{margin-top:20px!important}
+.back-button{margin-top:20px;padding:15px 8px;border:0;background:transparent;color:var(--navy);font:inherit;font-size:13px;font-weight:850;cursor:pointer}
+@media(max-width:600px){.wizard-card{padding:22px 16px}.wizard-progress{gap:8px;margin-bottom:27px}.wizard-step{font-size:11px;gap:6px}.wizard-step span{width:29px;height:29px}.choice-grid{grid-template-columns:1fr}.choice span{min-height:43px}.question legend{font-size:14px}.wizard-actions{grid-template-columns:1fr}.wizard-actions .wizard-button{margin-top:0!important}.back-button{margin-top:10px;grid-row:2}}
+
+
+
+.photo-delivery{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:185px 185px;gap:12px;align-content:center;min-height:410px;width:100%;max-width:550px;padding:12px;border-radius:24px;background:#fff;box-shadow:0 24px 65px #10143d55;overflow:hidden}
+.agency-photo{position:relative;min-width:0;min-height:0;overflow:hidden;border-radius:14px;background:#d8dbea}
+.agency-photo>img{width:100%;height:100%;object-fit:cover;display:block}
+.agency-main{grid-column:1;grid-row:1}
+.agency-main>img{object-position:42% center}
+.agency-side{grid-column:2;grid-row:1}
+.agency-side>img{object-position:45% center}
+.truck-tile{grid-column:1;grid-row:2}
+.truck-tile .truck-photo{object-position:center center}
+.photo-tag{position:absolute;left:9px;bottom:9px;padding:7px 9px;border-radius:7px;background:#20265feF;color:#ffe600;font-size:8px;font-weight:950;letter-spacing:.07em;box-shadow:0 3px 10px #0003}
+.truck-door-logo{position:absolute;left:43%;top:42%;width:65px;height:58px;padding:5px;background:#fff;border:1px solid #e6e8f0;border-radius:6px;box-shadow:0 3px 9px #0003;display:grid;place-items:center}
+.truck-door-logo img{width:100%;height:100%;object-fit:contain}
+.parcels-tile{display:block;grid-column:2;grid-row:2}
+.box-logo{position:absolute;z-index:2;width:43px;height:39px;padding:4px;background:#fff;border:1px solid #e2e4eb;border-radius:4px;box-shadow:0 3px 8px #0003;display:grid;place-items:center}
+.box-logo img{width:100%;height:100%;object-fit:contain}
+.box-logo-one{left:16%;top:25%;transform:rotate(-5deg)}
+.box-logo-two{right:16%;top:43%;transform:rotate(4deg)}
+.box-logo-three{left:35%;bottom:17%;transform:rotate(-2deg)}
+.photo-caption{position:absolute;z-index:5;bottom:12px;left:12px;right:12px;display:grid;gap:4px;padding:11px 14px;border:1px solid #ffffff40;border-radius:12px;background:#171d58ed;color:#fff;box-shadow:0 7px 20px #10143d35}
+.photo-caption b{font-size:12px}.photo-caption span{font-size:9px;color:#ffe600;font-weight:850;letter-spacing:.06em}
+@media(min-width:701px){.photo-delivery{grid-template-columns:1fr 1fr;grid-template-rows:185px 185px}.agency-main{grid-column:1;grid-row:1}.agency-side{grid-column:2;grid-row:1}.truck-tile{grid-column:1;grid-row:2}.parcels-tile{grid-column:2;grid-row:2}}
+@media(max-width:700px){.photo-delivery{min-height:340px;grid-template-columns:1fr 1fr;grid-template-rows:145px 135px;gap:8px;padding:8px;border-radius:18px;margin-top:6px}.agency-main{grid-column:1;grid-row:1}.agency-side{grid-column:2;grid-row:1}.truck-tile{grid-column:1;grid-row:2}.parcels-tile{grid-column:2;grid-row:2}.photo-tag{left:6px;bottom:6px;padding:6px 7px;font-size:7px}.truck-door-logo{width:48px;height:43px;left:40%;top:42%;padding:4px}.box-logo{width:31px;height:29px;padding:3px}.photo-caption{bottom:8px;left:8px;right:8px;padding:9px 11px}.photo-caption b{font-size:10px}.photo-caption span{font-size:8px}}
+
+
+.hero-single{display:block;width:100%;height:auto;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(32,38,95,.22);background:#f1cf37}.hero-single img{width:100%;height:auto;object-fit:contain;object-position:center}@media(max-width:800px){.hero-single{height:auto;border-radius:20px}.hero-single img{height:auto;object-fit:contain}}
+/* Cabeçalho: logo ML Coletas à esquerda, Mercado Livre centralizado e CTA à direita */
+.header .nav{
+ min-height:100px;
+ display:flex;
+ flex-direction:row;
+ align-items:center;
+ justify-content:space-between;
+ gap:16px;
+}
+.header .nav>.brand-logo{
+ display:block;
+ flex:0 0 72px;
+ width:72px;
+ height:72px;
+ object-fit:cover;
+ border-radius:14px;
+}
+.header .nav .nav-right{
+ position:static;
+ inset:auto;
+ transform:none;
+ display:flex;
+ flex:1 1 auto;
+ min-width:0;
+ align-items:center;
+ justify-content:flex-end;
+ gap:16px;
+}
+.header .nav .meli-word{
+ position:absolute;
+ left:50%;
+ top:50%;
+ transform:translate(-50%,-50%);
+ display:block;
+ width:150px;
+ max-width:30%;
+ max-height:54px;
+ object-fit:contain;
+}
+.header .nav .meli-fallback{
+ display:none;
+ position:absolute;
+ left:50%;
+ top:50%;
+ transform:translate(-50%,-50%);
+ font-size:17px;
+ font-weight:950;
+ white-space:nowrap;
+}
+.header .nav .nav-cta{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ min-height:44px;
+ padding:13px 19px;
+ font-size:12px;
+ white-space:nowrap;
+}
+@media(max-width:700px){
+ .header .nav{min-height:76px;padding:10px 0;gap:8px}
+ .header .nav>.brand-logo{flex-basis:52px;width:52px;height:52px;border-radius:11px}
+ .header .nav .nav-right{flex:1 1 auto;gap:6px}
+ .header .nav .meli-word{width:112px;max-width:34%;max-height:38px}
+ .header .nav .nav-cta{min-height:38px;padding:10px 12px;font-size:9px;letter-spacing:0}
+}
+@media(max-width:380px){
+ .header .nav{min-height:68px;padding:8px 0;gap:5px}
+ .header .nav>.brand-logo{flex-basis:44px;width:44px;height:44px}
+ .header .nav .meli-word{width:88px;max-width:32%;max-height:30px}
+ .header .nav .nav-cta{min-height:35px;padding:9px 9px;font-size:8px}
+}
+</style>
+</head>
+<body>
+<header class="header">
+ <div class="wrap nav">
+  <img class="brand-logo" src="assets/ponto-coleta.jpg" alt="Logo ML Coletas">
+  <div class="nav-right">
+   <img class="meli-word" src="https://upload.wikimedia.org/wikipedia/commons/1/16/Mercado_Livre_wordmark_%28Portuguese_version%29.svg" alt="Mercado Livre" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+   <span class="meli-fallback">mercado livre</span>
+   <a class="nav-cta" href="#cadastro">QUERO SABER MAIS</a>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="tag">Oportunidade para comerciantes</span>
+   <h1>SEU COMÉRCIO PODE SER UM <span>PONTO DE COLETA?</span></h1>
+   <p class="hero-copy">Conheça como funciona a candidatura para atuar como ponto de coleta de encomendas do <strong>Mercado Livre</strong>. Apresente seu estabelecimento, entenda os requisitos e converse com nossa equipe.</p>
+   <a class="btn" href="#cadastro">QUERO CONHECER A OPORTUNIDADE <span>→</span></a>
+   <div class="hero-note"><b>✓</b> Pré-cadastro simples • Atendimento pelo WhatsApp</div>
+  </div>
+  <div class="hero-visual hero-single">
+   <img src="assets/Entrega%20Mercado%20Livre%20na%20Loja%20de%20Coleta.png" alt="Entrega de encomenda em ponto de coleta do Mercado Livre, com caminhão de entregas" loading="eager">
+  </div>
+ </div>
+</section>
+<section class="section form-section" id="cadastro">
+ <div class="wrap">
+  <form class="form-card wizard-card" id="leadForm">
+   <div class="wizard-progress" aria-label="Progresso do cadastro">
+    <div class="wizard-step active" id="progress1"><span>1</span><b>Questionário rápido</b></div>
+    <div class="wizard-line" id="progressLine"></div>
+    <div class="wizard-step" id="progress2"><span>2</span><b>Seus dados</b></div>
+   </div>
+   <section class="wizard-panel" id="questionStep">
+    <div class="form-card-head"><div><span class="kicker">ETAPA 1 DE 2</span><h3>Responda 5 perguntas rápidas</h3><p>É rapidinho! Marque uma opção em cada pergunta.</p></div><span class="form-chip">1 DE 2</span></div>
+    <div class="question-list">
+     <fieldset class="question"><legend><span>01</span> Quantas pessoas entram na sua loja por dia?</legend>
+      <div class="choice-grid"><label class="choice"><input type="radio" name="movimento" value="Até 20 pessoas" required><span>Até 20 pessoas</span></label><label class="choice"><input type="radio" name="movimento" value="De 20 a 50 pessoas"><span>De 20 a 50 pessoas</span></label><label class="choice"><input type="radio" name="movimento" value="De 50 a 100 pessoas"><span>De 50 a 100 pessoas</span></label><label class="choice"><input type="radio" name="movimento" value="Mais de 100 pessoas"><span>Mais de 100 pessoas</span></label></div>
+     </fieldset>
+     <fieldset class="question"><legend><span>02</span> Você tem espaço para guardar pacotes?</legend>
+      <div class="choice-grid"><label class="choice"><input type="radio" name="espaco" value="Sim, bastante espaço" required><span>Sim, bastante espaço</span></label><label class="choice"><input type="radio" name="espaco" value="Sim, um espaço pequeno"><span>Sim, um espaço pequeno</span></label><label class="choice"><input type="radio" name="espaco" value="Não tenho espaço disponível"><span>Não tenho espaço disponível</span></label></div>
+     </fieldset>
+     <fieldset class="question"><legend><span>03</span> Como é o movimento nos dias mais fracos?</legend>
+      <div class="choice-grid"><label class="choice"><input type="radio" name="dias_fracos" value="Baixo" required><span>Baixo</span></label><label class="choice"><input type="radio" name="dias_fracos" value="Moderado"><span>Moderado</span></label><label class="choice"><input type="radio" name="dias_fracos" value="Bom"><span>Bom</span></label><label class="choice"><input type="radio" name="dias_fracos" value="Varia bastante"><span>Varia bastante</span></label></div>
+     </fieldset>
+     <fieldset class="question"><legend><span>04</span> Você gostaria de oferecer produtos ou serviços aos clientes que forem buscar pacotes?</legend>
+      <div class="choice-grid"><label class="choice"><input type="radio" name="ofertas" value="Sim, descontos" required><span>Sim, descontos</span></label><label class="choice"><input type="radio" name="ofertas" value="Sim, produtos ou serviços"><span>Sim, produtos ou serviços</span></label><label class="choice"><input type="radio" name="ofertas" value="Sim, promoções"><span>Sim, promoções</span></label><label class="choice"><input type="radio" name="ofertas" value="Não"><span>Não</span></label></div>
+     </fieldset>
+     <fieldset class="question"><legend><span>05</span> Seu estabelecimento tem endereço fixo e está em funcionamento?</legend>
+      <div class="choice-grid"><label class="choice"><input type="radio" name="funcionamento" value="Sim, os dois" required><span>Sim, os dois</span></label><label class="choice"><input type="radio" name="funcionamento" value="Tenho endereço, mas ainda não estou funcionando"><span>Tenho endereço, mas ainda não estou funcionando</span></label><label class="choice"><input type="radio" name="funcionamento" value="Ainda não tenho um ponto físico"><span>Ainda não tenho um ponto físico</span></label></div>
+     </fieldset>
+    </div>
+    <button class="btn wizard-button" id="continueToData" type="button">CONTINUAR PARA O CADASTRO <span>→</span></button>
+    <p class="privacy">Responda às cinco perguntas para continuar.</p>
+    <div class="notice" id="questionNotice" role="alert">Selecione uma opção em cada pergunta.</div>
+   </section>
+   <section class="wizard-panel" id="dataStep" hidden>
+    <div class="form-card-head"><div><span class="kicker">ETAPA 2 DE 2</span><h3>Seus dados</h3><p>Agora informe os dados para nossa equipe entrar em contato.</p></div><span class="form-chip">2 DE 2</span></div>
+    <div class="fields">
+     <div class="field"><label for="nome">Nome completo <span>(opcional)</span></label><input id="nome" name="nome" autocomplete="name" placeholder="Seu nome completo"></div>
+     <div class="field full">
+      <label>Documento <span>(opcional)</span></label>
+      <div class="document-tabs" role="group" aria-label="Tipo de documento">
+       <button class="document-tab active" type="button" data-document="CPF" aria-pressed="true">CPF</button>
+       <button class="document-tab" type="button" data-document="CNPJ" aria-pressed="false">CNPJ</button>
+      </div>
+      <input id="documento" name="documento" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00">
+     </div>
+     <div class="field"><label for="telefone">WhatsApp *</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></div>
+     <div class="field"><label for="email">E-mail <span>(opcional)</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com"></div>
+     <div class="field full"><label for="comercio">Nome do comércio *</label><input id="comercio" name="comercio" required placeholder="Nome do estabelecimento"></div>
+     <div class="field full"><label for="endereco">Endereço (rua/avenida) *</label><input id="endereco" name="endereco" autocomplete="street-address" required placeholder="Nome da rua ou avenida"></div>
+     <div class="field"><label for="numero">Número *</label><input id="numero" name="numero" inputmode="numeric" autocomplete="address-line2" required placeholder="Número do imóvel"></div>
+     <div class="field"><label for="cep">CEP *</label><input id="cep" name="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" required placeholder="00000-000"></div>
+     <div class="field"><label for="cidade">Cidade *</label><input id="cidade" name="cidade" required autocomplete="address-level2" placeholder="Sua cidade"></div>
+     <div class="field"><label for="estado">Estado *</label><select id="estado" name="estado" required><option value="">Selecione</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div>
+    </div>
+    <div class="wizard-actions"><button class="back-button" id="backToQuestions" type="button">← Voltar às perguntas</button><button class="btn wizard-button" type="submit">ENVIAR PELO WHATSAPP <span>→</span></button></div>
+    <div class="notice" id="notice" role="status">Abrindo o WhatsApp…</div>
+   </section>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><img class="footer-meli-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/16/Mercado_Livre_wordmark_%28Portuguese_version%29.svg" alt="Mercado Livre" loading="lazy"><small>Atendimento e pré-cadastro de interessados.</small></div><div class="footer-copy">Informação e captação de interessados em pontos de coleta de encomendas.</div></div></footer>
+<script>
+const leadForm=document.getElementById('leadForm');
+const questionStep=document.getElementById('questionStep');
+const dataStep=document.getElementById('dataStep');
+const questionNotice=document.getElementById('questionNotice');
+const progress1=document.getElementById('progress1');
+const progress2=document.getElementById('progress2');
+const progressLine=document.getElementById('progressLine');
+
+function showDataStep(){
+ const groups=['movimento','espaco','dias_fracos','ofertas','funcionamento'];
+ const complete=groups.every(name=>leadForm.querySelector('input[name="'+name+'"]:checked'));
+ if(!complete){questionNotice.style.display='block';const first=groups.find(name=>!leadForm.querySelector('input[name="'+name+'"]:checked'));leadForm.querySelector('input[name="'+first+'"]').focus();return;}
+ questionNotice.style.display='none';
+ questionStep.hidden=true;dataStep.hidden=false;
+ progress1.classList.remove('active');progress1.classList.add('done');
+ progress2.classList.add('active');progressLine.classList.add('done');
+ document.getElementById('cadastro').scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.getElementById('continueToData').addEventListener('click',showDataStep);
+document.getElementById('backToQuestions').addEventListener('click',()=>{
+ dataStep.hidden=true;questionStep.hidden=false;
+ progress2.classList.remove('active');progress1.classList.remove('done');progress1.classList.add('active');progressLine.classList.remove('done');
+ document.getElementById('cadastro').scrollIntoView({behavior:'smooth',block:'start'});
+});
+leadForm.querySelectorAll('.question input').forEach(input=>input.addEventListener('change',()=>{questionNotice.style.display='none';}));
+let documentType='CPF';
+const documentInput=document.getElementById('documento');
+document.querySelectorAll('.document-tab').forEach(tab=>tab.addEventListener('click',()=>{
+ documentType=tab.dataset.document;
+ document.querySelectorAll('.document-tab').forEach(item=>{
+  const active=item===tab;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));
+ });
+ documentInput.value='';
+ documentInput.maxLength=documentType==='CPF'?14:18;
+ documentInput.placeholder=documentType==='CPF'?'000.000.000-00':'00.000.000/0000-00';
+}));
+documentInput.addEventListener('input',()=>{
+ const digits=documentInput.value.replace(/\D/g,'').slice(0,documentType==='CPF'?11:14);
+ let value=digits;
+ if(documentType==='CPF'){
+  value=value.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2');
+ }else{
+  value=value.replace(/^(\d{2})(\d)/,'$1.$2').replace(/^(\d{2})\.(\d{3})(\d)/,'$1.$2.$3').replace(/\.(\d{3})(\d)/,'.$1/$2').replace(/(\d{4})(\d)/,'$1-$2');
+ }
+ documentInput.value=value;
+});
+document.getElementById('cep').addEventListener('input',e=>{
+ const digits=e.target.value.replace(/\D/g,'').slice(0,8);
+ e.target.value=digits.length>5?digits.slice(0,5)+'-'+digits.slice(5):digits;
+});
+leadForm.addEventListener('submit',function(e){
+ e.preventDefault();
+ if(dataStep.hidden){showDataStep();return;}
+ const required=['telefone','comercio','endereco','numero','cep','cidade','estado'];
+ for(const id of required){const field=document.getElementById(id);if(!field.reportValidity()){field.focus();return;}}
+ const d=new FormData(this);
+ const msg=[
+  'Olá! Tenho interesse em conhecer como meu comércio pode se candidatar a um ponto de coleta de encomendas do Mercado Livre.',
+  '',
+  'QUESTIONÁRIO INICIAL',
+  'Pessoas que entram na loja por dia: '+d.get('movimento'),
+  'Espaço para guardar pacotes: '+d.get('espaco'),
+  'Movimento nos dias mais fracos: '+d.get('dias_fracos'),
+  'Interesse em oferecer produtos ou serviços: '+d.get('ofertas'),
+  'Endereço fixo e funcionamento: '+d.get('funcionamento'),
+  '',
+  'DADOS DO INTERESSADO',
+  'Nome completo: '+(d.get('nome')||'Não informado'),
+  documentType+': '+(d.get('documento')||'Não informado'),
+  'WhatsApp: '+d.get('telefone'),
+  'E-mail: '+(d.get('email')||'Não informado'),
+  'Comércio: '+d.get('comercio'),
+  'Endereço: '+d.get('endereco')+', nº '+d.get('numero'),
+  'CEP: '+d.get('cep'),
+  'Cidade/UF: '+d.get('cidade')+'/'+d.get('estado')
+ ].join('\n');
+ document.getElementById('notice').style.display='block';
+ window.open('https://wa.me/5511962747345?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');
+});
+
+if (window.location.pathname.replace(/\/$/, '') === '/cadastro') {
+ window.addEventListener('load', () => setTimeout(() => {
+  document.getElementById('cadastro')?.scrollIntoView({behavior:'auto', block:'start'});
+ }, 80));
+}
+</script>
+</body>
+</html>
